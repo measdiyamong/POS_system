@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.panel1 = new System.Windows.Forms.Panel();
+            this.FormLogIn = new System.Windows.Forms.Panel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
@@ -40,21 +40,21 @@
             this.label6 = new System.Windows.Forms.Label();
             this.btnCancel = new System.Windows.Forms.Button();
             this.btnLogin = new System.Windows.Forms.Button();
-            this.panel1.SuspendLayout();
+            this.FormLogIn.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
-            // panel1
+            // FormLogIn
             // 
-            this.panel1.BackColor = System.Drawing.Color.MediumPurple;
-            this.panel1.Controls.Add(this.clickSignin);
-            this.panel1.Controls.Add(this.label2);
-            this.panel1.Controls.Add(this.label1);
-            this.panel1.Controls.Add(this.pictureBox1);
-            this.panel1.Location = new System.Drawing.Point(3, -1);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(412, 471);
-            this.panel1.TabIndex = 0;
+            this.FormLogIn.BackColor = System.Drawing.Color.MediumPurple;
+            this.FormLogIn.Controls.Add(this.clickSignin);
+            this.FormLogIn.Controls.Add(this.label2);
+            this.FormLogIn.Controls.Add(this.label1);
+            this.FormLogIn.Controls.Add(this.pictureBox1);
+            this.FormLogIn.Location = new System.Drawing.Point(3, -1);
+            this.FormLogIn.Name = "FormLogIn";
+            this.FormLogIn.Size = new System.Drawing.Size(412, 471);
+            this.FormLogIn.TabIndex = 0;
             // 
             // pictureBox1
             // 
@@ -187,11 +187,11 @@
             this.Controls.Add(this.textBoxPassword);
             this.Controls.Add(this.textBoxUsername);
             this.Controls.Add(this.label4);
-            this.Controls.Add(this.panel1);
+            this.Controls.Add(this.FormLogIn);
             this.Name = "Form1";
             this.Text = "Login";
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
+            this.FormLogIn.ResumeLayout(false);
+            this.FormLogIn.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -200,7 +200,7 @@
 
         #endregion
 
-        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Panel FormLogIn;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label clickSignin;
