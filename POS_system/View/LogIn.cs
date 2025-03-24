@@ -16,5 +16,25 @@ namespace POS_system
         {
             InitializeComponent();
         }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBoxUsername_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBoxPassword_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void clickSignin_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
