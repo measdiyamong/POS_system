@@ -190,6 +190,7 @@
             this.Controls.Add(this.FormLogIn);
             this.Name = "Form1";
             this.Text = "Login";
+            this.Load += new System.EventHandler(this.Form1_Load);
             this.FormLogIn.ResumeLayout(false);
             this.FormLogIn.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
