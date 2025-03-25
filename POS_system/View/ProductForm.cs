@@ -16,5 +16,10 @@ namespace POS_system.View
         {
             InitializeComponent();
         }
+
+        private void ProductForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
