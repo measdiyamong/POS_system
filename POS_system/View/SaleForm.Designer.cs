@@ -126,6 +126,7 @@
             this.btnRegister.TabIndex = 21;
             this.btnRegister.Text = "Submit";
             this.btnRegister.UseVisualStyleBackColor = false;
+            this.btnRegister.Click += new System.EventHandler(this.btnRegister_Click);
             // 
             // btnClear
             // 
@@ -203,9 +204,10 @@
             this.label5.ForeColor = System.Drawing.Color.Black;
             this.label5.Location = new System.Drawing.Point(113, 226);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(100, 29);
+            this.label5.Size = new System.Drawing.Size(88, 29);
             this.label5.TabIndex = 14;
-            this.label5.Text = "Email : ";
+            this.label5.Text = "QTY : ";
+            this.label5.Click += new System.EventHandler(this.label5_Click);
             // 
             // txtPassword
             // 
@@ -225,6 +227,7 @@
             this.label4.Size = new System.Drawing.Size(188, 29);
             this.label4.TabIndex = 12;
             this.label4.Text = "Amount Total : ";
+            this.label4.Click += new System.EventHandler(this.label4_Click);
             // 
             // txtUsername
             // 
@@ -242,9 +245,9 @@
             this.label3.ForeColor = System.Drawing.Color.Black;
             this.label3.Location = new System.Drawing.Point(113, 146);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(153, 29);
+            this.label3.Size = new System.Drawing.Size(124, 29);
             this.label3.TabIndex = 10;
-            this.label3.Text = "Username : ";
+            this.label3.Text = "Product : ";
             // 
             // txtId
             // 
