@@ -36,5 +36,15 @@ namespace POS_system.View
         {
 
         }
+
+        private void btnUpdate_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Total_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
